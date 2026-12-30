@@ -1,0 +1,39 @@
+{
+  "impresa": "Maggengo Valtellina S.r.l.",
+  "deposito": "Sondrio",
+  "nodi": [
+    {"nome": "Sondrio", "lat": 46.1701, "lon": 9.8705, "domanda_kg": 0},
+    {"nome": "Albosaggia", "lat": 46.1472, "lon": 9.8532, "domanda_kg": 180},
+    {"nome": "Berbenno di Valtellina", "lat": 46.1687, "lon": 9.7423, "domanda_kg": 320},
+    {"nome": "Chiesa in Valmalenco", "lat": 46.2638, "lon": 9.8484, "domanda_kg": 390},
+    {"nome": "Ponte in Valtellina", "lat": 46.1746, "lon": 9.9803, "domanda_kg": 260},
+    {"nome": "Teglio", "lat": 46.1724, "lon": 10.0671, "domanda_kg": 350}
+  ],
+  "distanze_m": [
+    [0, 4098.6, 11637.8, 14427.8, 10182.6, 20657.1],
+    [4384.9, 0, 10743.6, 18723.9, 13075.3, 23549.9],
+    [11851.5, 10779.3, 0, 24884.7, 21497.9, 31972.5],
+    [15338.7, 18561.9, 24713.7, 0, 24545.5, 35020.1],
+    [9566.1, 13148.3, 21555, 24667.2, 0, 10600.4],
+    [20040.7, 23622.8, 32029.6, 35141.8, 10600.4, 0]
+  ],
+  "tempi_s": [
+    [0, 485.5, 967, 1387.1, 825.5, 1502.7],
+    [529.9, 0, 997, 1818.3, 1110, 1787.2],
+    [1009.4, 998.2, 0, 2192.8, 1581.3, 2258.5],
+    [1464.5, 1820.5, 2190.7, 0, 2154.1, 2831.3],
+    [789, 1119.6, 1583.8, 2152.1, 0, 783],
+    [1468.7, 1799.3, 2263.5, 2831.8, 787.5, 0]
+  ],
+  "parametri_tempo": {
+    "fattore_tempo_guida": 1.15,
+    "scarico_min_per_cliente": 20,
+    "tempo_fisso_deposito_min": 30
+  },
+  "scenari": {
+    "A": {"nome": "Un autocarro frigorifero", "veicoli": 1, "capacita_kg": 3000,
+          "noleggio_giorno": 250, "costo_km": 0.38, "costo_ora": 29},
+    "B": {"nome": "Due furgoni frigoriferi", "veicoli": 2, "capacita_kg": 900,
+          "noleggio_giorno": 150, "costo_km": 0.27, "costo_ora": 26}
+  }
+}

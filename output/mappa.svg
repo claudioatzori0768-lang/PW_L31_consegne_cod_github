@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" role="img" aria-label="Regioni di convenienza al variare delle due tariffe di noleggio">
+<rect x="58" y="24" width="542" height="286" fill="#dfeaf4"/>
+<path d="M58.0 284.1L583.8 24.0L600.0 24.0L600.0 310.0L58.0 310.0z" fill="#f9e3d6"/>
+<line x1="58.0" y1="284.1" x2="583.8" y2="24.0" stroke="#22303c" stroke-width="2"/>
+<text x="58.0" y="328.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">100</text>
+<text x="148.3" y="328.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">150</text>
+<text x="238.7" y="328.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">200</text>
+<text x="329.0" y="328.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">250</text>
+<text x="419.3" y="328.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">300</text>
+<text x="509.7" y="328.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">350</text>
+<text x="600.0" y="328.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">400</text>
+<text x="50.0" y="314.0" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">40</text>
+<text x="50.0" y="242.5" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">80</text>
+<text x="50.0" y="171.0" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">120</text>
+<text x="50.0" y="99.5" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">160</text>
+<text x="50.0" y="28.0" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">200</text>
+<text x="329.0" y="350.0" font-size="12.5" fill="#22303c" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">Noleggio dell&#x27;autocarro (€/giorno)</text>
+<text x="2.0" y="13.0" font-size="12" fill="#6b7780" text-anchor="start" font-weight="400" font-family="Segoe UI, Arial, sans-serif">Noleggio di ciascun furgone (€/giorno)</text>
+<text x="175.4" y="74.1" font-size="14" fill="#1f5f99" text-anchor="middle" font-weight="700" font-family="Segoe UI, Arial, sans-serif">conviene 1 autocarro</text>
+<text x="464.5" y="238.5" font-size="14" fill="#c8571b" text-anchor="middle" font-weight="700" font-family="Segoe UI, Arial, sans-serif">convengono 2 furgoni</text>
+<circle cx="329.0" cy="113.4" r="6" fill="#22303c"/>
+<text x="319.0" y="104.4" font-size="12.5" fill="#22303c" text-anchor="end" font-weight="600" font-family="Segoe UI, Arial, sans-serif">caso base</text>
+</svg>

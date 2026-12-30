@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Costo giornaliero al variare di: Noleggio di ciascun furgone (€/giorno)">
+<line x1="58" x2="388" y1="250.0" y2="250.0" stroke="#e3e8eb"/>
+<text x="50.0" y="254.0" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">200</text>
+<line x1="58" x2="388" y1="193.5" y2="193.5" stroke="#e3e8eb"/>
+<text x="50.0" y="197.5" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">300</text>
+<line x1="58" x2="388" y1="137.0" y2="137.0" stroke="#e3e8eb"/>
+<text x="50.0" y="141.0" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">400</text>
+<line x1="58" x2="388" y1="80.5" y2="80.5" stroke="#e3e8eb"/>
+<text x="50.0" y="84.5" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">500</text>
+<line x1="58" x2="388" y1="24.0" y2="24.0" stroke="#e3e8eb"/>
+<text x="50.0" y="28.0" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">600</text>
+<text x="58.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">50</text>
+<text x="124.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">80</text>
+<text x="190.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">110</text>
+<text x="256.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">140</text>
+<text x="322.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">170</text>
+<text x="388.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">200</text>
+<text x="223.0" y="290.0" font-size="12.5" fill="#22303c" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">Noleggio di ciascun furgone (€/giorno)</text>
+<text x="50.0" y="13.0" font-size="12" fill="#6b7780" text-anchor="start" font-weight="400" font-family="Segoe UI, Arial, sans-serif">€/giorno</text>
+<line x1="278.0" x2="278.0" y1="24" y2="250" stroke="#6b7780" stroke-dasharray="4 4"/>
+<text x="283.0" y="243.0" font-size="11.5" fill="#6b7780" text-anchor="start" font-weight="400" font-family="Segoe UI, Arial, sans-serif" stroke="#fff" stroke-width="4" paint-order="stroke">valore base</text>
+<line x1="58.0" y1="124.6" x2="388.0" y2="124.6" stroke="#1f5f99" stroke-width="3"/>
+<text x="395.0" y="128.6" font-size="12.5" fill="#1f5f99" text-anchor="start" font-weight="700" font-family="Segoe UI, Arial, sans-serif">1 autocarro</text>
+<line x1="58.0" y1="214.4" x2="388.0" y2="44.9" stroke="#c8571b" stroke-width="3"/>
+<text x="395.0" y="48.9" font-size="12.5" fill="#c8571b" text-anchor="start" font-weight="700" font-family="Segoe UI, Arial, sans-serif">2 furgoni</text>
+<circle cx="232.9" cy="124.6" r="6" fill="#fff" stroke="#22303c" stroke-width="2.5"/>
+<text x="232.9" y="110.6" font-size="12.5" fill="#22303c" text-anchor="middle" font-weight="700" font-family="Segoe UI, Arial, sans-serif" stroke="#fff" stroke-width="4" paint-order="stroke">pareggio 129,48</text>
+</svg>

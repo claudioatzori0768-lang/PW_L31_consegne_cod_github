@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un autocarro o due furgoni? Consegne agroalimentari da Sondrio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Un autocarro o due furgoni?</h1>
+<p>Confronto economico dei percorsi di consegna di un distributore agroalimentare, da Sondrio a cinque comuni vicini.</p>
+</header>
+<main>
+<h2>Il contesto</h2>
+<p>L'impresa di riferimento è {{IMPRESA}}, grossista di formaggi, salumi e prodotti per la ristorazione che serve alberghi, ristoranti e pizzerie della Valtellina. Località e distanze sono reali; quantità, portate e prezzi sono ipotesi di progetto e non dati forniti dall'impresa.</p>
+
+<h2>I dati</h2>
+<div class="scorri"><table class="nodi"><thead><tr><th>Nodo</th><th>Località</th><th>Da consegnare</th></tr></thead><tbody>{{NODI}}</tbody></table></div>
+<figure>{{FIG_GRAFO}}<figcaption>Il grafo completo dell'istanza. In evidenza gli archi con il deposito; i numeri sono chilometri stradali, media fra andata e ritorno.</figcaption></figure>
+<h3>Distanze stradali (km)</h3>
+<div class="scorri"><table>{{MATRICE}}</table></div>
+<h3>Veicoli e prezzi unitari, IVA esclusa</h3>
+<div class="scorri"><table><thead><tr><th></th><th>Un autocarro</th><th>Due furgoni</th></tr></thead><tbody>{{PREZZI}}</tbody></table></div>
+
+<h2>I percorsi ottimi</h2>
+<h3>Scenario A: un autocarro frigorifero</h3>
+<p>{{GIRO_A}}</p>
+<figure>{{FIG_PERCORSO_A}}<figcaption>Giro ottimo con un solo veicolo. Sugli archi la distanza in chilometri.</figcaption></figure>
+<h3>Scenario B: due furgoni frigoriferi</h3>
+<p>Furgone 1: {{GIRO_B1}}<br>Furgone 2: {{GIRO_B2}}</p>
+<figure>{{FIG_PERCORSO_B}}<figcaption>Giri ottimi con due furgoni identici da 900 kg.</figcaption></figure>
+
+<h2>Il confronto nel caso base</h2>
+<div class="scorri"><table><thead><tr><th></th><th>Un autocarro</th><th>Due furgoni</th></tr></thead><tbody>{{CONFRONTO}}</tbody></table></div>
+
+<h2>Come cambia la convenienza</h2>
+<div class="coppia">
+<figure>{{FIG_NOLEGGIO_FURGONE}}<figcaption>Varia la tariffa di ciascun furgone.</figcaption></figure>
+<figure>{{FIG_NOLEGGIO_AUTOCARRO}}<figcaption>Varia la tariffa dell'autocarro.</figcaption></figure>
+<figure>{{FIG_COSTO_KM}}<figcaption>Varia il costo chilometrico di entrambi, nella stessa proporzione.</figcaption></figure>
+<figure>{{FIG_COSTO_ORA}}<figcaption>Varia il costo orario dell'autista dell'autocarro.</figcaption></figure>
+</div>
+<figure>{{FIG_MAPPA}}<figcaption>Le due tariffe di noleggio insieme: la retta separa le zone di convenienza.</figcaption></figure>
+
+<h2>Prova altri prezzi</h2>
+<div class="sim" id="sim">
+<label>Noleggio autocarro (€/giorno)<output></output><input type="range" data-s="A" data-c="noleggio" min="100" max="400" step="5"></label>
+<label>Noleggio di ciascun furgone (€/giorno)<output></output><input type="range" data-s="B" data-c="noleggio" min="40" max="250" step="5"></label>
+<label>Costo orario autista autocarro (€)<output></output><input type="range" data-s="A" data-c="costoOra" min="15" max="50" step="0.5"></label>
+<label>Costo orario autista furgone (€)<output></output><input type="range" data-s="B" data-c="costoOra" min="15" max="50" step="0.5"></label>
+<label>Costo chilometrico autocarro (€)<output></output><input type="range" data-s="A" data-c="costoKm" min="0.1" max="1.5" step="0.01"></label>
+<label>Costo chilometrico furgone (€)<output></output><input type="range" data-s="B" data-c="costoKm" min="0.1" max="1.5" step="0.01"></label>
+<div class="esito" aria-live="polite"><span class="a" id="ta"></span><span class="b" id="tb"></span><span id="verdetto"></span></div>
+</div>
+</main>
+<footer>Distanze e tempi: OSRM su dati © OpenStreetMap contributors (ODbL). Pagina generata da main.py.</footer>
+<script>
+const dati = {{DATI_JS}};
+const eur = x => x.toLocaleString("it-IT", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const tot = s => s.veicoli * s.noleggio + s.km * s.costoKm + s.ore * s.costoOra;
+function aggiorna() {
+  const a = tot(dati.A), b = tot(dati.B), d = Math.abs(a - b);
+  ta.textContent = "Un autocarro: " + eur(a) + " €";
+  tb.textContent = "Due furgoni: " + eur(b) + " €";
+  verdetto.textContent = d < 0.005 ? "Costi uguali" : (a < b ? "Conviene l'autocarro" : "Convengono i furgoni") + " per " + eur(d) + " €";
+}
+document.querySelectorAll("#sim input").forEach(i => {
+  const s = dati[i.dataset.s], c = i.dataset.c;
+  const mostra = () => { i.previousElementSibling.textContent = eur(s[c]); };
+  i.value = s[c]; mostra();
+  i.addEventListener("input", () => { s[c] = Number(i.value); mostra(); aggiorna(); });
+});
+aggiorna();
+</script>
+</body>
+</html>

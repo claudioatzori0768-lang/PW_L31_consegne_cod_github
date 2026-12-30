@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Costo giornaliero al variare di: Costo orario dell&#x27;autista dell&#x27;autocarro (€/ora)">
+<line x1="58" x2="388" y1="250.0" y2="250.0" stroke="#e3e8eb"/>
+<text x="50.0" y="254.0" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">375</text>
+<line x1="58" x2="388" y1="204.8" y2="204.8" stroke="#e3e8eb"/>
+<text x="50.0" y="208.8" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">400</text>
+<line x1="58" x2="388" y1="159.6" y2="159.6" stroke="#e3e8eb"/>
+<text x="50.0" y="163.6" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">425</text>
+<line x1="58" x2="388" y1="114.4" y2="114.4" stroke="#e3e8eb"/>
+<text x="50.0" y="118.4" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">450</text>
+<line x1="58" x2="388" y1="69.2" y2="69.2" stroke="#e3e8eb"/>
+<text x="50.0" y="73.2" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">475</text>
+<line x1="58" x2="388" y1="24.0" y2="24.0" stroke="#e3e8eb"/>
+<text x="50.0" y="28.0" font-size="12" fill="#6b7780" text-anchor="end" font-weight="400" font-family="Segoe UI, Arial, sans-serif">500</text>
+<text x="58.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">20</text>
+<text x="124.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">25</text>
+<text x="190.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">30</text>
+<text x="256.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">35</text>
+<text x="322.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">40</text>
+<text x="388.0" y="268.0" font-size="12" fill="#6b7780" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">45</text>
+<text x="223.0" y="290.0" font-size="12.5" fill="#22303c" text-anchor="middle" font-weight="400" font-family="Segoe UI, Arial, sans-serif">Costo orario dell&#x27;autista dell&#x27;autocarro (€/ora)</text>
+<text x="50.0" y="13.0" font-size="12" fill="#6b7780" text-anchor="start" font-weight="400" font-family="Segoe UI, Arial, sans-serif">€/giorno</text>
+<line x1="176.8" x2="176.8" y1="24" y2="250" stroke="#6b7780" stroke-dasharray="4 4"/>
+<text x="181.8" y="243.0" font-size="11.5" fill="#6b7780" text-anchor="start" font-weight="400" font-family="Segoe UI, Arial, sans-serif" stroke="#fff" stroke-width="4" paint-order="stroke">valore base</text>
+<line x1="58.0" y1="241.6" x2="388.0" y2="29.1" stroke="#1f5f99" stroke-width="3"/>
+<text x="395.0" y="33.1" font-size="12.5" fill="#1f5f99" text-anchor="start" font-weight="700" font-family="Segoe UI, Arial, sans-serif">1 autocarro</text>
+<line x1="58.0" y1="90.9" x2="388.0" y2="90.9" stroke="#c8571b" stroke-width="3"/>
+<text x="395.0" y="94.9" font-size="12.5" fill="#c8571b" text-anchor="start" font-weight="700" font-family="Segoe UI, Arial, sans-serif">2 furgoni</text>
+<circle cx="292.0" cy="90.9" r="6" fill="#fff" stroke="#22303c" stroke-width="2.5"/>
+<text x="292.0" y="76.9" font-size="12.5" fill="#22303c" text-anchor="middle" font-weight="700" font-family="Segoe UI, Arial, sans-serif" stroke="#fff" stroke-width="4" paint-order="stroke">pareggio 37,73</text>
+</svg>

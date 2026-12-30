@@ -1,0 +1,26 @@
+:root { --testo:#22303c; --tenue:#5d6b76; --linea:#d9e0e5; --a:#1f5f99; --b:#c8571b; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--testo); background:#fff; font:17px/1.6 "Segoe UI",Arial,sans-serif; }
+header, main, footer { max-width:960px; margin:0 auto; padding:0 20px; }
+header { padding-top:48px; padding-bottom:12px; border-bottom:3px solid var(--testo); }
+h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+h2 { font-size:1.4rem; margin:48px 0 10px; }
+h3 { font-size:1.08rem; margin:28px 0 6px; }
+p { max-width:70ch; }
+header p, figcaption, footer { color:var(--tenue); }
+figure { margin:18px 0 26px; }
+figure svg { width:100%; height:auto; display:block; border:1px solid var(--linea); }
+figcaption { font-size:.92rem; margin-top:6px; }
+.scorri { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:.95rem; font-variant-numeric:tabular-nums; }
+th, td { padding:7px 10px; border-bottom:1px solid var(--linea); text-align:right; }
+th:first-child, td:first-child { text-align:left; }
+.nodi td:nth-child(2), .nodi th:nth-child(2) { text-align:left; }
+.coppia { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:0 24px; }
+.sim { border:1px solid var(--linea); padding:18px 20px; }
+.sim label { display:grid; grid-template-columns:1fr 90px; gap:2px 12px; margin-bottom:12px; }
+.sim input { grid-column:1/-1; width:100%; }
+.sim output { text-align:right; font-weight:600; }
+.esito { display:flex; flex-wrap:wrap; gap:8px 36px; font-size:1.15rem; margin-top:8px; }
+.a { color:var(--a); font-weight:700; } .b { color:var(--b); font-weight:700; }
+footer { margin-top:56px; padding-top:16px; padding-bottom:40px; border-top:1px solid var(--linea); font-size:.9rem; }
